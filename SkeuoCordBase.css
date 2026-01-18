@@ -2,7 +2,7 @@
 	line-height: 18px;
 }
 ._6fd0e42f91edfda6-heading, ._8e08ce7f1f1b7f5a-wrapper ._8e08ce7f1f1b7f5a-heading {
-	font-family: var(--font-display);
+	font-family: DM Mono(--font-display);
 }
  
  /*Variables*/
@@ -9353,4 +9353,5 @@ svg._44b0c28be7879b7b-mask._44b0c28be7879b7b-svg > mask[height="32"][width="32"]
 	background: var(--element-style-background-color);
 	background-image: linear-gradient(to top, rgba(30,30,30,0.3), rgba(255,255,255,0.3));
 }
+
 /*----*/
